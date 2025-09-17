@@ -1,0 +1,8 @@
+name: SeasonalShards
+version: '0.1-1.21.1'
+main: net.ravinvt.seasonalShards.SeasonalShards
+api-version: '1.21'
+prefix: SS
+authors: [ RavinVT ]
+description: The seasons you want but don't need
+website: https://github.com/RavinVT/SeasonalShards
